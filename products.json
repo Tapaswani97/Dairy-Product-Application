@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Fresh Milk",
+    "price": 50,
+    "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150"
+  },
+  {
+    "id": 2,
+    "name": "Butter",
+    "price": 120,
+    "image": "https://images.unsplash.com/photo-1589985270958-0c4c5f1a0b1d"
+  },
+  {
+    "id": 3,
+    "name": "Cheese",
+    "price": 200,
+    "image": "https://images.unsplash.com/photo-1552767059-ce182ead6c1b"
+  },
+  {
+    "id": 4,
+    "name": "Curd",
+    "price": 40,
+    "image": "https://images.unsplash.com/photo-1604908177071-7b6e4b7d9d64"
+  }
+]
